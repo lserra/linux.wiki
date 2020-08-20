@@ -102,9 +102,10 @@ This happens because spaces are denoted like `cd`. And, it takes you to the `hom
 
 - *find*: search for files in a directory hierarchy. The general form of the command is: `find (starting directory) (matching criteria and actions)`. This command will begin looking in the starting folder you specify and proceed to search through all accessible subfolders. You may specify more than one starting directory for searching. You have several options for matching criteria: 
 
-`-atime n` => File was accessed n days ago
-
-`-mtime n` => File was modified n days ago
+```shell
+-atime n => File was accessed n days ago
+-mtime n => File was modified n days ago
+```
 
 - *tree*:
 
