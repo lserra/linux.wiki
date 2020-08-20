@@ -110,7 +110,7 @@ $ find . -name new_file -mtime 7
 For the first example, is searching for files was accessed 7 days ago: `-atime n`.
 For the second example, is searching for files was modified 7 days ago: `-mtime n`.
 
-- *pwd*: when you want to know which path you are in, you can use this command. It gives us the absolute path, which means the path that starts from the root. The root is the base of the Linux file system. It is denoted by a forward slash `/`. The user folder is usually something like `/home/username`.
+- *pwd*: when you want to know which path you are in, you can use this command (`pwd = print work directory`). It gives us the absolute path, which means the path that starts from the root. The root is the base of the Linux file system. It is denoted by a forward slash `/`. The user folder is usually something like `/home/username`.
 
 ```shell
 $ pwd
