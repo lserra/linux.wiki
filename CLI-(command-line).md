@@ -98,4 +98,4 @@ So, again we will get an error saying that the folder `DIY Hacking` does not exi
 $ cd DIY\ Hacking
 ```
 
-This happens because spaces are denoted like `cd`. And, it takes you to the `home` folder. To go back from a folder to the folder before that, you can type 'cd ..'. The two dots represent back.
+This happens because spaces are denoted like `cd`. And, it takes you to the `home` folder. To go back from a folder to the folder before that, you can type `cd ..`. The two dots represent back.
