@@ -103,10 +103,16 @@ This happens because spaces are denoted like `cd`. And, it takes you to the `hom
 - *find*: search for files in a directory hierarchy. The general form of the command is: `find (starting directory) (matching criteria and actions)`. This command will begin looking in the starting folder you specify and proceed to search through all accessible subfolders. You may specify more than one starting directory for searching. You have several options for matching criteria: 
 
 ```shell
--atime n => File was accessed n days ago
--mtime n => File was modified n days ago
+$ find . -name *.txt -atime 7
+$ find . -name new_file -mtime 7
 ```
 
-- *tree*:
+For the first example, is searching for files was accessed 7 days ago: `-atime n`.
+For the second example, is searching for files was modified 7 days ago: `-mtime n`.
 
-- *pwd*:
+- *pwd*: when you want to know which path you are in, you can use this command. It gives us the absolute path, which means the path that starts from the root. The root is the base of the Linux file system. It is denoted by a forward slash `/`. The user folder is usually something like `/home/username`.
+
+```shell
+$ pwd
+```
+
