@@ -36,7 +36,7 @@ But, if you want to create a new **folder** called “DIY Hacking”, then you c
 $ mkdir DIY\ Hacking
 ```
 
-- *rmdir*: this command deletes a **folder**. But, in this case, this command can only be used to delete an empty folder. To delete a folder containing files, you must use `rm`.
+- *rmdir*: this command deletes a **folder**. But, in this case, this command can only be used to delete an empty folder. To delete a folder containing files, you must use `rm -r`.
 
 ```shell
 $ rmdir DIY\ Hacking
