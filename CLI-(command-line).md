@@ -83,18 +83,18 @@ $ cd DIY
 The command is case sensitive, and you have to type in the name of the folder exactly as it is. But there is a problem with these commands. Imagine you have a folder called **Projects**. In this case, when you type:
 
 ```shel
-cd projects
+$ cd projects
 ```
 
 Well, in this case, we will get an error saying that the folder `projects` does not exist. Now another example, we want to go to the folder `DIY Hacking`
 
 ```shel
-cd DIY Hacking
+$ cd DIY Hacking
 ```
 
 So, again we will get an error saying that the folder `DIY Hacking` does not exist. To solve this issue we can use a backward slash. That is, we can use:
 
 ```shel
-cd DIY\ Hacking
+$ cd DIY\ Hacking
 ```
 This happens because spaces are denoted like `cd`. And, it takes you to the `home` folder. To go back from a folder to the folder before that, you can type 'cd ..'. The two dots represent back.
