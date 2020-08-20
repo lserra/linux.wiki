@@ -54,7 +54,7 @@ But, we can also use the `mv` command to *rename* a file. For example, if we wan
 $ mv new_file.txt old_file.txt
 ```
 
-- **cp**: use this command to copy files from folder to another folder. It takes two arguments: The first is the location of the file to be copied, the second is where to copy.
+- **cp**: use this command to copy files from folder to another folder. It takes two arguments: the first is the location of the file to be copied, the second is where to copy.
 
 ```shell
 $ cp /home/new_file.txt /DIY/
