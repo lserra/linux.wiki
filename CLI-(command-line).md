@@ -48,13 +48,13 @@ $ rmdir DIY\ Hacking
 $ mv /DIY/new_file.txt /DIY\ Hacking/
 ```
 
-But, we can also use the `mv` command to *rename* a file. For example, if we want to rename the file “new_file.txt” to “old_file.txt”, we can use:
+But, we can also use the `mv` command to *rename* a file. For example, if we want to rename the file `new_file.txt` to `old_file.txt`, we can use:
 
 ```shell
 $ mv new_file.txt old_file.txt
 ```
 
-- **cp**: use this command to copy files from folder to another folder. It takes two arguments: the first is the location of the file to be copied, the second is where to copy.
+- **cp**: this command is used to copy files from folder to another folder. It takes two arguments: the first is the location of the file to be copied, the second is where to copy.
 
 ```shell
 $ cp /home/new_file.txt /DIY/
@@ -74,27 +74,28 @@ $ ls
 
 Also, we can see all the hidden files by using the command `ls -a`.
 
-- *cd*: use this command to go to a folder. For example, if you are in the `home` folder, and you want to go to the `DIY` folder, then you can type:
+- *cd*: we use this command to go to a specif folder. For example, if you are in the `home` folder, and you want to go to the `DIY` folder, then you can type:
 
 ```shell
 $ cd DIY
 ```
 
-The command is case sensitive, and you have to type in the name of the folder exactly as it is. But there is a problem with these commands. Imagine you have a folder called **Projects**. In this case, when you type:
+Remember that all commands are *case sensitive*, and is very important you type the name of the folder exactly as is. Now let's suppose that we have a folder called **Projects**. In this case, when you type:
 
 ```shel
 $ cd projects
 ```
 
-Well, in this case, we will get an error saying that the folder `projects` does not exist. Now another example, we want to go to the folder `DIY Hacking`
+We will get an error saying that the folder `projects` does not exist. Now another example, we want to go to the folder `DIY Hacking`
 
 ```shel
 $ cd DIY Hacking
 ```
 
-So, again we will get an error saying that the folder `DIY Hacking` does not exist. To solve this issue we can use a backward slash. That is, we can use:
+So, again we will get an error saying that the folder `DIY Hacking` does not exist. To solve this issue, we can use a backward slash. That is, we can use:
 
 ```shel
 $ cd DIY\ Hacking
 ```
+
 This happens because spaces are denoted like `cd`. And, it takes you to the `home` folder. To go back from a folder to the folder before that, you can type 'cd ..'. The two dots represent back.
