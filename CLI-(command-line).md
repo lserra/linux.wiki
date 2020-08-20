@@ -3,7 +3,6 @@ The Linux command line is a text interface to your computer. Often referred to a
 So, basically, a shell is a program that receives commands from the user and gives it to the OS to process, and it shows the output. Linux's shell is its main part.
 
 Now let's know the commands most used in Linux to work with folders and files. To do that we should use the `Terminal` of Linux.
-To open the `Terminal`, you can press `Ctrl+Alt+T`, or press `Alt+F2`, and type `gnome-terminal`, and press `enter`.
 
 - *touch*: this command is used to create a file. It can be anything, from an empty text file to an empty zip file. 
 
