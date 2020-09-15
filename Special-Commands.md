@@ -9,3 +9,19 @@ The `&` symbol at the end of the command instructs the bash to run this command 
 ```shell
 $ nohup ./tpod.py > results.txt
 ```
+
+- `scp`: this command allows you to transfer files from a **local** machine to a **remote** computer and vice-versa. We can use this command this way:
+
+```shell
+scp local_file.txt remote_user@remote_machine:remote_path
+```
+
+Use the command below to transfer a file from a **remote** computer to your **local** machine:
+
+```shell
+scp remote_user@remote_machine:remote_path local_path
+```
+
+- `ssh`:
+
+- `tar`:
