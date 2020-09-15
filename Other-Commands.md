@@ -12,7 +12,7 @@ Shows us the manual pages of the `cd` command. Another way to know how to use co
 $ cd –help
 ```
 
-- `echo`: this command helps us move some data, usually text into a file. For example, if you want to create a new text file or add to an already made text file, you just need to type:
+- *echo*: this command helps us move some data, usually text into a file. For example, if you want to create a new text file or add to an already made text file, you just need to type:
 
 ```shell
 $ echo Hello, this is a test! >> test.txt
@@ -24,7 +24,7 @@ Also, the `echo` command helps us see the value of an environment variable. For 
 $ echo $PATH
 ```
 
-- `cat`: this is the command to display the contents of a file.
+- *cat*: this is the command to display the contents of a file.
 
 ```shell
 $ cat test.txt
@@ -41,3 +41,5 @@ If you want to display the last 10 first rows, you just need to type:
 ```shell
 $ tail -10 large_file.txt
 ```
+
+- *chmod*:
