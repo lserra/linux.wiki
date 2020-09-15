@@ -10,6 +10,6 @@ $ tar -cvf backup-14-09-2020.tar /home/myfolder/
 
 What does mean each option that we have used in the above command for creating a tar archive file?
 
->c – Creates a new .tar archive file.
->v – Verbosely show the .tar file progress.
->f – File name type of the archive file.
+> c – Creates a new .tar archive file.
+> v – Verbosely show the .tar file progress.
+> f – File name type of the archive file.
