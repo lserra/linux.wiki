@@ -42,4 +42,20 @@ If you want to display the last 10 first rows, you just need to type:
 $ tail -10 large_file.txt
 ```
 
-- *chmod*:
+- *chmod*: we can use this command to make a file executable and to change the permissions granted to it in Linux. Let's suppose that we have a python script named "tpod.py" on the computer. And we'll need to run “tpod.py” every day at 9 am. To make this file a file executable, we can use the command this way:
+
+```shell
+chmod +x tpod.py
+```
+
+Or 
+
+```shell
+chmod 755 tpod.py
+```
+
+To give it root permissions for root executable, we can use:
+
+```shell
+sudo chmod +x tpod.py
+```
