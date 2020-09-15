@@ -4,4 +4,8 @@
 $ nohup ./tpod.py &
 ```
 
-The output of this command will be saved in the file `nohup.out`, which will be created in the current directory (where the command was executed).
+The output of this command will be saved in the file `nohup.out`, which will be created in the current directory (where the command was executed). To save the output to a file named file, we can use:
+
+```shell
+nohup ./tpod.py > results.txt
+```
