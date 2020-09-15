@@ -21,7 +21,3 @@ Use the command below to transfer a file from a **remote** computer to your **lo
 ```shell
 scp remote_user@remote_machine:remote_path local_path
 ```
-
-- `ssh`:
-
-- `tar`:
