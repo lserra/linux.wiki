@@ -23,3 +23,23 @@ Also, the `echo` command helps us see the value of an environment variable. For 
 ```shell
 $ echo $PATH
 ```
+
+Use the `cat` command to display the contents of a file.
+
+```shell
+$ cat test.txt
+```
+
+But if the file is very large, we can use `head -n` or `tail -n` commands. For example, if you want to display 10 first rows, you just need to type:
+
+```shell
+$ head -10 large_file.txt
+```
+
+If you want to last 10 first rows, you just need to type:
+
+```shell
+$ tail -10 large_file.txt
+```
+
+
