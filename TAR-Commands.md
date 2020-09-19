@@ -33,11 +33,11 @@ $ tar -xvf backup-14-09-2020.tar
 In this case, we are using the option **x** (extract). If you want to extract in a different directory then use the option `-C` and the path of the directory. For example:
 
 ```shell
-$ tar -xvf backup-14-09-2020.tar -C /home/my_backups/14092020/
+$ tar -xvf backup-14-09-2020.tar -C /home/myfolder/14092020/
 ```
 
 To uncompress the `tar.gz` archive file, just run the following command. If would like to uncompress in a different directory then use the option `-C` and the path of the directory, as we showed in the above example.
 
 ```shell
-$ tar -xvf backup-14-09-2020.tar.gz -C /home/my_backups/14092020/
+$ tar -xvf backup-14-09-2020.tar.gz -C /home/myfolder/14092020/
 ```
