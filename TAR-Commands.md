@@ -24,6 +24,8 @@ $ tar cvzf backup-14-09-2020.tar.gz /home/myfolder/
 
 To extract a `tar` file, just use the following command. 
 
+- Extract `tar` Archive File
+
 ```shell
 $ tar -xvf backup-14-09-2020.tar
 ```
