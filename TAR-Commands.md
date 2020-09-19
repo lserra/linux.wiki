@@ -21,3 +21,15 @@ To create a compressed **gzip** archive file we use the option as z. (Note: `tar
 ```shell
 $ tar cvzf backup-14-09-2020.tar.gz /home/myfolder/
 ```
+
+To extract a `tar` file, just use the following command. 
+
+```shell
+$ tar -xvf backup-14-09-2020.tar
+```
+
+In this case, we are using the option **x** (extract). If you want to extract in a different directory then use option as `-C` (specified directory). For example:
+
+```shell
+$ tar -xvf backup-14-09-2020.tar -C /home/my_backups/14092020/
+```
